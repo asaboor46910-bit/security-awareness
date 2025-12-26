@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Security Awareness Framework</title>
+    
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #3498db;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.8));
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 { margin-bottom: 20px; font-size: 2.5rem; }
+        
+        .hero button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #3498db;
+            border: none;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .hero button:hover { background-color: #2980b9; }
+
+        /* General Layout */
+        .container {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        /* Infographics Grid */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .poster-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .canva-placeholder {
+            background: #eee;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            color: #777;
+            margin-top: 15px;
+            border: 2px dashed #ccc;
+        }
+
+        /* Video Grid */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .video-card {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .video-card video {
+            width: 100%;
+            border-radius: 4px;
+        }
+
+        .video-card p {
+            font-weight: bold;
+            margin-top: 10px;
+            padding: 0 5px;
+        }
+
+        /* Upload Form */
+        .upload-section {
+            background: white;
+            border-radius: 8px;
+            padding: 40px;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        #uploadForm {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 400px;
+            margin: 20px auto;
+        }
+
+        input {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        button[type="submit"] {
+            background-color: #27ae60;
+            color: white;
+            padding: 12px;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        button[type="submit"]:hover { background-color: #219150; }
+
+        /* Google Form Iframe */
+        .form-container iframe {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: white;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #bdc3c7;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">CyberSafe Students</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#infographics">Infographics</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#videos">Videos</a></li>
+            <li><a href="#upload">Upload</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Student Security Awareness Framework</h1>
+        <p>Master digital safety with our visual guides, quizzes, and community videos.</p>
+        <button onclick="location.href='#infographics'">Start Learning</button>
+    </section>
+
+    <section id="infographics" class="container">
+        <h2>Security Infographics</h2>
+        <div class="gallery">
+            <div class="poster-card">
+                <h3>Password Safety</h3>
+                <div class="canva-placeholder">
+                    <p>Canva Embed Code Goes Here</p>
+                </div>
+            </div>
+            <div class="poster-card">
+                <h3>Phishing Awareness</h3>
+                <div class="canva-placeholder">
+                   <p>Canva Embed Code Goes Here</p>
+                </div>
+            </div>
+            <div class="poster-card">
+                <h3>Social Media Privacy</h3>
+                <div class="canva-placeholder">
+                   <p>Canva Embed Code Goes Here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="container">
+        <h2>Knowledge Assessment (50 Qs)</h2>
+        <div class="form-container">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdc.../viewform?embedded=true" 
+                    width="100%" height="640" frameborder="0" marginheight="0" marginwidth="0">
+                Loading form...
+            </iframe>
+        </div>
+    </section>
+
+    <section id="videos" class="container">
+        <h2>Informational Videos</h2>
+        <div class="video-grid" id="videoGallery">
+            <div class="video-card">
+                <video controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Example: Introduction to Cyber Security</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="upload" class="container upload-section">
+        <h2>Upload Your Video</h2>
+        <p>Contribute to the security framework by sharing your own video.</p>
+        <form id="uploadForm">
+            <input type="text" id="videoTitle" placeholder="Enter Video Title" required>
+            <input type="file" id="videoFile" accept="video/*" required>
+            <button type="submit">Upload Now</button>
+        </form>
+        <div id="uploadStatus" style="margin-top: 15px; font-weight: bold;"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Student Security Framework. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const uploadForm = document.getElementById('uploadForm');
+            const videoGallery = document.getElementById('videoGallery');
+            const statusMsg = document.getElementById('uploadStatus');
+
+            uploadForm.addEventListener('submit', function(e) {
+                e.preventDefault(); // Stop page reload
+
+                // Get values
+                const title = document.getElementById('videoTitle').value;
+                const fileInput = document.getElementById('videoFile');
+                const file = fileInput.files[0];
+
+                if (file) {
+                    // Create object URL for local preview
+                    const videoURL = URL.createObjectURL(file);
+
+                    // Create HTML for new video
+                    const newVideoCard = document.createElement('div');
+                    newVideoCard.classList.add('video-card');
+                    
+                    // Add content
+                    newVideoCard.innerHTML = `
+                        <video controls>
+                            <source src="${videoURL}" type="${file.type}">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p>${title}</p>
+                        <small style="color: #27ae60;">New Upload</small>
+                    `;
+
+                    // Add to gallery
+                    videoGallery.appendChild(newVideoCard);
+
+                    // Success Feedback
+                    uploadForm.reset();
+                    statusMsg.textContent = "Video uploaded and added to the gallery below!";
+                    statusMsg.style.color = "#27ae60";
+
+                    // Scroll to the new video
+                    newVideoCard.scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    statusMsg.textContent = "Please select a file first.";
+                    statusMsg.style.color = "#c0392b";
+                }
+            });
+        });
+    </script>
+</body>
+</html>
